@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya Creative Studio | Главная</title>
+    <!-- Подключение Bootstrap (для красоты и адаптивности) [citation:2][citation:4] -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Подключение нашего CSS-файла -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- НАВИГАЦИЯ (меню сайта) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-primary">Riya</span> Studio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Портфолио</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (Hero Section) с красивым градиентом -->
+    <header class="hero-section">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold">Создаём цифровые шедевры</h1>
+                    <p class="lead">Студия дизайна Riya превращает ваши идеи в современные, быстрые и красивые сайты. Мы используем Bootstrap и новейшие технологии [citation:2][citation:9].</p>
+                    <div class="mt-4">
+                        <a href="#portfolio" class="btn btn-primary btn-lg me-2">Наши работы</a>
+                        <a href="#contact" class="btn btn-outline-secondary btn-lg">Связаться</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://placehold.co/600x400/6a5acd/white?text=Riya+Creative" alt="Hero Image" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- СЕКЦИЯ "УСЛУГИ" (с иконками) -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Наши услуги</h2>
+                <p class="text-muted">Что мы делаем лучше всего</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <i class="fas fa-code fa-3x text-primary mb-3"></i>
+                        <h4>Веб-разработка</h4>
+                        <p>Создаём современные адаптивные сайты с использованием Bootstrap, HTML5, CSS3 и JavaScript [citation:4][citation:7].</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+                        <h4>Веб-дизайн</h4>
+                        <p>Разрабатываем уникальный, современный и удобный интерфейс, который запоминается [citation:5].</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+                        <h4>SEO оптимизация</h4>
+                        <p>Делаем ваш сайт видимым в поисковых системах, привлекаем целевую аудиторию.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ "ПОРТФОЛИО" (примеры работ) -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Наше портфолио</h2>
+                <p class="text-muted">Недавние проекты, которыми мы гордимся</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="portfolio-item">
+                        <img src="https://placehold.co/600x400/6a5acd/white?text=Mod+Manager" class="img-fluid rounded-3" alt="Mod Manager проект">
+                        <div class="p-3">
+                            <h5>Мод-менеджер для игр</h5>
+                            <p class="text-muted">Стильный AI-сгенерированный интерфейс [citation:6]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="portfolio-item">
+                        <img src="https://placehold.co/600x400/ff69b4/white?text=Video+Converter" class="img-fluid rounded-3" alt="Видео конвертер">
+                        <div class="p-3">
+                            <h5>Видеостудия-конвертер</h5>
+                            <p class="text-muted">Современный сервис для обработки видео</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="portfolio-item">
+                        <img src="https://placehold.co/600x400/20b2aa/white?text=Cloud+Storage" class="img-fluid rounded-3" alt="Облачное хранилище">
+                        <div class="p-3">
+                            <h5>Облачное хранилище</h5>
+                            <p class="text-muted">Файловый менеджер с красивой авторизацией</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ "О КОМПАНИИ" с прогресс-барами (навыки) -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold">Мы — команда профессионалов</h2>
+                    <p class="mt-3">Студия Riya объединяет дизайнеров и разработчиков, которые создают сайты, приносящие прибыль. Мы следим за трендами и используем лучшие практики [citation:5].</p>
+                    <div class="mt-4">
+                        <div class="mb-3">
+                            <p>HTML/CSS <span class="float-end">95%</span></p>
+                            <div class="progress"><div class="progress-bar" style="width:95%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <p>JavaScript <span class="float-end">90%</span></p>
+                            <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <p>UI/UX дизайн <span class="float-end">92%</span></p>
+                            <div class="progress"><div class="progress-bar" style="width:92%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://placehold.co/600x400/6a5acd/white?text=Team+Riya" alt="Team" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТНАЯ ФОРМА -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bold">Свяжитесь с нами</h2>
+                        <p class="text-muted">Оставьте заявку, и мы обсудим ваш проект</p>
+                    </div>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control form-control-lg" placeholder="Ваше имя">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control form-control-lg" placeholder="Email">
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control form-control-lg" rows="5" placeholder="Сообщение"></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button class="btn btn-primary btn-lg px-5">Отправить</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Riya Creative Studio. Все права защищены.</p>
+            <div class="social-icons mt-3">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
